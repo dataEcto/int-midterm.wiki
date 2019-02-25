@@ -1,0 +1,2 @@
+Sometimes I like to write down some stuff just to help me with logic, design, coding, whatever.
+It's a very good practice to visualize game design (s/o to Eric zimmerman, you know what it is, Parker and Luke), so over the course of this assignment I will be doing just that and put in some of my doodles and whatnot.
